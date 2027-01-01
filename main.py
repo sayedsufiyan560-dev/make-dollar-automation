@@ -341,7 +341,7 @@ async def main():
         "-pix_fmt", "yuv420p",
         "-c:a", "aac", "-b:a", "128k",
         "-movflags", "+faststart",
-        str(final
+        str(final)
     ])
 
     print("VIDEO CREATED:", final)
